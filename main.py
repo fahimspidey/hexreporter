@@ -28,9 +28,9 @@ def banner():
 #### ##    ##  ######     ##    ##     ##         ##     ## ######## ##         #######  ##     ##    ##    
 
                                                                                          
-       🔥 INSTA-REPORT - Instagram Reporter Tool by @the_silent_hacker_raj 🔥
+       🔥 INSTA-REPORT - Instagram Reporter Tool by Hex🔥
  
-         SUBSCRIBE TO OUR YOUTUBE CHANNEL HACKER COLONY OFFICIAL🌐🤗
+                               CREDIT: ft.duranto🌐🤗
 """)
 
 def is_valid_username(username):
