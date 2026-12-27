@@ -17,20 +17,20 @@ def slow_print(text, color=Fore.WHITE, delay=0.03):
 def banner():
     os.system("cls" if os.name == "nt" else "clear")
     print(Fore.MAGENTA + Style.BRIGHT + r"""
+    
+    
+#### ##    ##  ######  ########    ###            ########  ######## ########   #######  ########  ######## 
+ ##  ###   ## ##    ##    ##      ## ##           ##     ## ##       ##     ## ##     ## ##     ##    ##    
+ ##  ####  ## ##          ##     ##   ##          ##     ## ##       ##     ## ##     ## ##     ##    ##    
+ ##  ## ## ##  ######     ##    ##     ## ####### ########  ######   ########  ##     ## ########     ##    
+ ##  ##  ####       ##    ##    #########         ##   ##   ##       ##        ##     ## ##   ##      ##    
+ ##  ##   ### ##    ##    ##    ##     ##         ##    ##  ##       ##        ##     ## ##    ##     ##    
+#### ##    ##  ######     ##    ##     ##         ##     ## ######## ##         #######  ##     ##    ##    
 
-
-#### ##    ##  ######  ########    ###            ########  ######## #######>
- ##  ###   ## ##    ##    ##      ## ##           ##     ## ##       ##     >
- ##  ####  ## ##          ##     ##   ##          ##     ## ##       ##     >
- ##  ## ## ##  ######     ##    ##     ## ####### ########  ######   #######>
- ##  ##  ####       ##    ##    #########         ##   ##   ##       ##     >
- ##  ##   ### ##    ##    ##    ##     ##         ##    ##  ##       ##     >
-#### ##    ##  ######     ##    ##     ##         ##     ## ######## ##     >
-
-                                                                            >
-       🔥 INSTA-REPORT - Instagram Reporter Tool by @ft.duranto 🔥
-
-                               ABBA KEDAI🌐🤗
+                                                                                         
+       🔥 INSTA-REPORT - Instagram Reporter Tool by @the_silent_hacker_raj 🔥
+ 
+         SUBSCRIBE TO OUR YOUTUBE CHANNEL HACKER COLONY OFFICIAL🌐🤗
 """)
 
 def is_valid_username(username):
@@ -42,7 +42,7 @@ def is_valid_username(username):
         return False
 
 def select_country():
-    slow_print("\n🌍 Select the Country of the Instagram Account:", Fore.YEL>
+    slow_print("\n🌍 Select the Country of the Instagram Account:", Fore.YELLOW)
     countries = [
         "🇮🇳 India",
         "🇺🇸 USA",
@@ -69,7 +69,7 @@ def select_reason():
         "Spam or Scam Activity"
     ]
     for i, reason in enumerate(reasons, start=1):
-slow_print(f"[{i}] {reason}", Fore.YELLOW)
+        slow_print(f"[{i}] {reason}", Fore.YELLOW)
     choice = input(Fore.GREEN + "📥 Enter reason number: ")
     try:
         return reasons[int(choice) - 1]
@@ -91,17 +91,17 @@ def main():
     print(Fore.GREEN + f"\n✅ Valid Username Detected: @{username}")
     print(Fore.BLUE + f"🌍 Country Selected: {country}")
     print(Fore.RED + f"🚫 Reason Selected: {reason}")
-    print(Fore.YELLOW + "\n🚀 Starting Instagram account report... (Press CT>
+    print(Fore.YELLOW + "\n🚀 Starting Instagram account report... (Press CTRL+C to stop)\n")
 
     try:
         count = 0
         while True:
             time.sleep(2)
             count += 1
-            print(Fore.GREEN + f"✅ 🌐Report #{count} sent for @{username} (>
+            print(Fore.GREEN + f"✅ 🌐Report #{count} sent for @{username} (Reason: {reason}) [REPORTED]")
     except KeyboardInterrupt:
         print(Fore.RED + "\n\n🛑 Reporting stopped by user (CTRL+C)")
-        print(Fore.BLUE + f"📊 Total reports sent: {count}")
+        print(Fore.BLUE + f"📊 Total fake reports sent: {count}")
 
 if __name__ == "__main__":
     main()
